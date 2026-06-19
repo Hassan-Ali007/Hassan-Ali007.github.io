@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Hassan Ali — Engineer & Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav-logo">HA/Portfolio</div>
+    <ul class="nav-links desktop-nav">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Hire Me</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul>
+      <li><a href="#about" onclick="closeMobileNav()">About</a></li>
+      <li><a href="#skills" onclick="closeMobileNav()">Skills</a></li>
+      <li><a href="#projects" onclick="closeMobileNav()">Projects</a></li>
+      <li><a href="#experience" onclick="closeMobileNav()">Experience</a></li>
+      <li><a href="#contact" onclick="closeMobileNav()">Hire Me</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-tag">electrical engineer · pakistan</div>
+    <h1 class="hero-name">Hassan<span class="accent">Ali.</span></h1>
+    <div class="hero-tags-row">
+      <span class="tag-pill">Embedded Systems</span>
+      <span class="tag-pill">AI &amp; ML</span>
+      <span class="tag-pill">IoT</span>
+      <span class="tag-pill">Edge AI</span>
+      <span class="tag-pill">Robotics</span>
+      <span class="tag-pill">NLP · RAG</span>
+    </div>
+    <p class="hero-bio">
+      I build systems where intelligence meets hardware — AI-powered robots, IoT deployments,
+      embedded firmware, and data-driven ML solutions. Final-year Electrical Engineering graduate
+      at FAST NUCES, Pakistan.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+      <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">1</span>
+        <span class="stat-label">Internship</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">10+</span>
+        <span class="stat-label">Projects</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">4yr</span>
+        <span class="stat-label">FAST NUCES</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">2026</span>
+        <span class="stat-label">Graduate</span>
+      </div>
+    </div>
+<div class="hero-photo-wrapper">
+      <img src="assets/profile.jpg" alt="Hassan Ali" class="hero-photo" />
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section" id="skills">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">What I Work With</span>
+        <h2 class="section-title">Technical Skills</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">⚡</div>
+          <h3>Firmware &amp; Programming</h3>
+          <p>Python, C++, C, C#, Java, JavaScript, Assembly, R, SQL, Verilog</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🔧</div>
+          <h3>Embedded Platforms</h3>
+          <p>Arduino, ESP8266/ESP32, NVIDIA Jetson Nano, NI ELVIS</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">📡</div>
+          <h3>Protocols &amp; Interfaces</h3>
+          <p>UART, I2C, SPI, PWM, ADC, GPIO, Bluetooth (BLE), WiFi, MQTT, HTTP</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🖥️</div>
+          <h3>Simulation &amp; Design</h3>
+          <p>MATLAB, Simulink, Proteus, AutoCAD, LabVIEW, Cisco Packet Tracer</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🛠️</div>
+          <h3>OS &amp; Dev Tools</h3>
+          <p>Linux (Ubuntu), Windows, VS Code, Jupyter Notebook, Git, MySQL, Android Studio</p>
+        </div>
+        <div class="skill-card">
+          <div class="skill-icon">🤖</div>
+          <h3>AI &amp; ML Frameworks</h3>
+          <p>TensorFlow/Keras, scikit-learn, LangChain, ChromaDB (RAG), OpenCV</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="section section-dark" id="projects">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">What I've Built</span>
+        <h2 class="section-title">Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card featured">
+          <div class="project-badge">FYP · 2025–2026</div>
+          <h3>Smart AI Receptionist Robot</h3>
+          <p class="project-org">FAST-NUCES</p>
+          <p class="project-desc">
+            Architected a fully autonomous front-desk robot on an NVIDIA Jetson Nano, optimizing
+            power distribution for a 10W supply and integrating a USB microphone array and speaker
+            system. Implemented local AI inference for low-latency NLP within strict embedded
+            memory and thermal constraints. Engineered an end-to-end conversational pipeline with
+            STT, TTS, and a RAG framework using ChromaDB — zero cloud dependency.
+          </p>
+          <div class="project-tags">
+            <span>Jetson Nano</span><span>RAG</span><span>ChromaDB</span>
+            <span>Whisper STT</span><span>TinyLlama</span><span>Piper TTS</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-badge">ML / Python</div>
+          <h3>Financial Fraud Detection Model</h3>
+          <p class="project-desc">
+            Built a machine learning pipeline to detect fraudulent financial transactions using
+            Python, applying classification algorithms and feature engineering techniques.
+          </p>
+          <div class="project-tags">
+            <span>Python</span><span>scikit-learn</span><span>ML</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-badge">IoT</div>
+          <h3>IoT Weather Monitoring System</h3>
+          <p class="project-desc">
+            Designed and deployed a real-time weather monitoring system using ESP32 with sensor
+            data acquisition, wireless transmission over WiFi, and MQTT cloud data logging.
+          </p>
+          <div class="project-tags">
+            <span>ESP32</span><span>MQTT</span><span>WiFi</span><span>Sensors</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-badge">Robotics</div>
+          <h3>Autonomous Obstacle-Avoidance Vehicle</h3>
+          <p class="project-desc">
+            Built an autonomous mobile robot using Arduino with ultrasonic sensors and a
+            PID-based control loop for real-time obstacle detection and avoidance.
+          </p>
+          <div class="project-tags">
+            <span>Arduino</span><span>PID</span><span>Robotics</span>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-badge">Software</div>
+          <h3>School Management System</h3>
+          <p class="project-desc">
+            Developed a full-featured school management system with Java and SQL, covering
+            student records, attendance, grades, and administrative workflows.
+          </p>
+          <div class="project-tags">
+            <span>Java</span><span>SQL</span><span>OOP</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">Where I've Worked</span>
+        <h2 class="section-title">Experience</h2>
+      </div>
+      <div class="timeline">
+
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">Jun – Aug 2024</div>
+            <h3>Electrical Engineering Intern</h3>
+            <p class="timeline-org">Atlas Honda · Pakistan</p>
+            <ul>
+              <li>Assisted in analysis and optimization of industrial operational processes and hardware workflows.</li>
+              <li>Performed on-site hardware diagnostics and documented process improvement recommendations for production line systems.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-dot education"></div>
+          <div class="timeline-content">
+            <div class="timeline-date">2022 – 2026</div>
+            <h3>BS Electrical Engineering</h3>
+            <p class="timeline-org">FAST-NUCES · Chiniot-Faisalabad, Pakistan</p>
+            <ul>
+              <li>Relevant Coursework: Machine Learning, Internet of Things, Embedded Systems, Digital Design, Operating Systems, Data Structures, Computer Vision, Control Systems</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-dark contact-section" id="contact">
+    <div class="section-inner contact-inner">
+      <div class="section-header">
+        <span class="section-eyebrow">Get In Touch</span>
+        <h2 class="section-title">Hire Me</h2>
+      </div>
+      <p class="contact-sub">Open to embedded systems roles, IoT projects, and edge AI opportunities.</p>
+      <div class="contact-links">
+        <a href="mailto:hassanali87654321@gmail.com" class="contact-card">
+          <span class="contact-icon">✉️</span>
+          <span>hassanali87654321@gmail.com</span>
+        </a>
+        <a href="https://www.linkedin.com/in/hassan-ali-4104b3416" target="_blank" class="contact-card">
+          <span class="contact-icon">💼</span>
+          <span>LinkedIn Profile</span>
+        </a>
+        <a href="tel:+923403382331" class="contact-card">
+          <span class="contact-icon">📞</span>
+          <span>+92 340 3382331</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 Hassan Ali · Built with ❤️ in Pakistan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
